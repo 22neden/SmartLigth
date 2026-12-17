@@ -1,0 +1,10 @@
+digraph G { graph[fontname="DejaVu Sans", dpi=200, rankdir=LR]; node[fontname="DejaVu Sans", shape=record, fontsize=10]; edge[fontname="DejaVu Sans", fontsize=9, arrowhead=vee];
+ server[label="{server.js|Express (REST API)\lSocket.IO\l|createApp()\lcreateTransport()\l}"];
+ dev[label="{DeviceService|state, config, history\levents, records\l|onData()\lhandleLine()\lsend(name, value)\lhistoryCsv()\l}"];
+ proto[label="{protocol.js||parseLine()\lbuildCommand()\lparseCsvLog()\l}"];
+ tr[label="{«interface» Transport|open() write() close()\lподії: open, data, close\l}"];
+ demo[label="DemoTransport"]; tcp[label="TcpTransport\n(stripTelnet)"]; ser[label="SerialTransport"];
+ logic[label="{lampLogic.js||computeTarget()\larduinoMap()\l}"];
+ ui[label="{public/app.js|Chart.js графік\lкартки, форми, таблиця\l}"];
+ server->dev; dev->proto; dev->tr; demo->tr[arrowhead=empty, style=dashed]; tcp->tr[arrowhead=empty, style=dashed]; ser->tr[arrowhead=empty, style=dashed]; demo->logic; ui->server[label="WebSocket", dir=both];
+}

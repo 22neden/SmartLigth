@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "author": "Smart Light coursework",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-mega",
+      "id": "mega",
+      "top": 150,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-lcd2004",
+      "id": "lcd",
+      "top": -90,
+      "left": 430,
+      "attrs": {
+        "pins": "i2c"
+      }
+    },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr",
+      "top": -40,
+      "left": -20,
+      "attrs": {
+        "lux": "500"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "lamp",
+      "top": -70,
+      "left": 280,
+      "attrs": {
+        "color": "yellow",
+        "label": "Lamp"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 30,
+      "left": 235,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-ir-receiver",
+      "id": "ir",
+      "top": -80,
+      "left": 180,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ir-remote",
+      "id": "remote",
+      "top": 120,
+      "left": 470,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ds1307",
+      "id": "rtc",
+      "top": 420,
+      "left": 240,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-microsd-card",
+      "id": "sd",
+      "top": 420,
+      "left": 40,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    [
+      "ldr:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "ldr:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ldr:AO",
+      "mega:A0",
+      "green",
+      []
+    ],
+    [
+      "mega:6",
+      "r1:1",
+      "orange",
+      []
+    ],
+    [
+      "r1:2",
+      "lamp:A",
+      "orange",
+      []
+    ],
+    [
+      "lamp:C",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ir:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "ir:GND",
+      "mega:GND.1",
+      "black",
+      []
+    ],
+    [
+      "ir:DAT",
+      "mega:2",
+      "blue",
+      []
+    ],
+    [
+      "lcd:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "lcd:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "lcd:SDA",
+      "mega:20",
+      "purple",
+      []
+    ],
+    [
+      "lcd:SCL",
+      "mega:21",
+      "gray",
+      []
+    ],
+    [
+      "rtc:5V",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "rtc:GND",
+      "mega:GND.2",
+      "black",
+      []
+    ],
+    [
+      "rtc:SDA",
+      "mega:20",
+      "purple",
+      []
+    ],
+    [
+      "rtc:SCL",
+      "mega:21",
+      "gray",
+      []
+    ],
+    [
+      "sd:VCC",
+      "mega:5V",
+      "red",
+      []
+    ],
+    [
+      "sd:GND",
+      "mega:GND.3",
+      "black",
+      []
+    ],
+    [
+      "sd:CS",
+      "mega:53",
+      "white",
+      []
+    ],
+    [
+      "sd:DI",
+      "mega:51",
+      "yellow",
+      []
+    ],
+    [
+      "sd:DO",
+      "mega:50",
+      "green",
+      []
+    ],
+    [
+      "sd:SCK",
+      "mega:52",
+      "blue",
+      []
+    ]
+  ],
+  "dependencies": {}
+}

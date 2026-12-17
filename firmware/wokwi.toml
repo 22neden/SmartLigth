@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = 'SmartLight/build/SmartLight.ino.hex'
+elf = 'SmartLight/build/SmartLight.ino.elf'
+rfc2217ServerPort = 4000

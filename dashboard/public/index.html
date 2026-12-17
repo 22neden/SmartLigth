@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Smart Light — керування освітленням</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='.5' y='.5' width='15' height='15' fill='%23090b09' stroke='%23eef3ec'/%3E%3Crect x='4' y='4' width='8' height='8' fill='%233dff74'/%3E%3C/svg%3E">
+  <script>
+    try {
+      var t = new URLSearchParams(location.search).get('theme') || localStorage.getItem('sl-theme');
+      if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/vendor/fonts/mono/400.css">
+  <link rel="stylesheet" href="/vendor/fonts/mono/500.css">
+  <link rel="stylesheet" href="/vendor/fonts/mono/600.css">
+  <link rel="stylesheet" href="/vendor/fonts/sans/300.css">
+  <link rel="stylesheet" href="/vendor/fonts/sans/400.css">
+  <link rel="stylesheet" href="/vendor/fonts/sans/500.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="offline">
+<div class="page">
+<div class="frame">
+  <i class="reg tl" aria-hidden="true"></i><i class="reg tr" aria-hidden="true"></i>
+  <i class="reg bl" aria-hidden="true"></i><i class="reg br" aria-hidden="true"></i>
+
+  <header class="top">
+    <div class="brand">
+      <span class="mark" aria-hidden="true"></span>
+      <div>
+        <h1 class="brand-name">Smart Light</h1>
+        <p class="brand-sub">Система автоматичного керування освітленням</p>
+      </div>
+    </div>
+    <div class="stat is-off" id="stSensor"><span class="k">Датчик</span><span class="v"><i class="led"></i><b>—</b></span></div>
+    <div class="stat is-off" id="stSd"><span class="k">SD-карта</span><span class="v"><i class="led"></i><b>—</b></span></div>
+    <div class="stat is-off" id="stLink">
+      <span class="k">Зв’язок <span class="act" aria-hidden="true"><i id="rx"></i>RX<i id="tx"></i>TX</span></span>
+      <span class="v"><i class="led"></i><b>—</b></span>
+    </div>
+    <div class="stat clock"><span class="k">Час пристрою</span><span class="v"><b id="clock">--:--:--</b><small id="date"></small></span></div>
+    <button class="theme" id="theme" type="button" title="Змінити тему" aria-label="Змінити тему"><i></i></button>
+  </header>
+
+  <main class="board">
+
+    <section class="cell c-lux" aria-labelledby="h-lux">
+      <header class="cell-h"><span class="idx">01</span><h2 id="h-lux">Освітленість</h2><span class="note">A0 · фоторезистор</span></header>
+      <div class="readout">
+        <output class="num xl" id="lux"><span class="lz">----</span></output>
+        <div class="readout-side">
+          <span class="unit">лк</span>
+          <span class="sub" id="luxClass">—</span>
+          <span class="sub dim" id="luxTrend">Δ —</span>
+        </div>
+      </div>
+      <div class="pin-bottom">
+      <div class="scale" id="scale" aria-hidden="true">
+        <div class="scale-zone" id="zoneOn"></div>
+        <div class="scale-hyst" id="zoneHyst"></div>
+        <div class="scale-track"></div>
+        <div class="scale-ticks" id="ticks"></div>
+        <div class="scale-thr" id="thrMark"><span id="thrLabel"></span></div>
+        <div class="scale-ptr" id="ptr" hidden></div>
+      </div>
+      <div class="scale-legend">
+        <span><i class="sw zone"></i>зона увімкнення</span>
+        <span><i class="sw hatch"></i>гістерезис</span>
+        <span class="r">лог. шкала · 0–10 000 лк</span>
+      </div>
+      </div>
+    </section>
+
+    <section class="cell c-lamp" aria-labelledby="h-lamp">
+      <header class="cell-h"><span class="idx">02</span><h2 id="h-lamp">Лампа</h2><span class="note">D6 · ШІМ</span></header>
+      <div class="readout">
+        <output class="num" id="bright"><span class="lz">---</span></output>
+        <div class="readout-side">
+          <span class="unit">%</span>
+          <span class="sub dim" id="pwm">ШІМ —</span>
+        </div>
+      </div>
+      <div class="segs" id="segs" aria-hidden="true"></div>
+      <div class="seg-scale" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100</span></div>
+      <dl class="kv pin-bottom">
+        <div><dt>Стан</dt><dd id="kvState">—</dd></div>
+        <div><dt>Потужність</dt><dd id="kvPower">—</dd></div>
+        <div><dt>Керування</dt><dd id="kvCtrl">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="cell c-mode" aria-labelledby="h-mode">
+      <header class="cell-h"><span class="idx">03</span><h2 id="h-mode">Режим роботи</h2><span class="note">веб · ІЧ-пульт</span></header>
+      <div class="seg-ctl" role="group" aria-labelledby="h-mode">
+        <button type="button" data-mode="AUTO" aria-pressed="false"><span class="code">A</span>Авто</button>
+        <button type="button" data-mode="MANUAL" aria-pressed="false"><span class="code">M</span>Ручний</button>
+        <button type="button" data-mode="OFF" aria-pressed="false"><span class="code">O</span>Вимк.</button>
+      </div>
+      <p class="desc" id="modeDesc">Очікування налаштувань від пристрою…</p>
+      <div class="slider pin-bottom">
+        <div class="slider-h"><label for="manual">Ручна яскравість</label><output id="manualVal" for="manual">—</output></div>
+        <input type="range" id="manual" min="0" max="100" step="5" value="70">
+        <div class="rticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="hint">Зміна яскравості перемикає систему в ручний режим.</p>
+      </div>
+    </section>
+
+    <section class="cell c-chart" aria-labelledby="h-chart">
+      <header class="cell-h">
+        <span class="idx">04</span><h2 id="h-chart">Телеметрія</h2>
+        <ul class="legend" aria-label="Умовні позначення">
+          <li><i class="ln lux"></i>освітленість, лк</li>
+          <li><i class="ln lamp"></i>лампа, %</li>
+          <li><i class="ln thr"></i>поріг</li>
+          <li><i class="sw hatch"></i>гістерезис</li>
+        </ul>
+        <div class="win" role="group" aria-label="Інтервал графіка">
+          <button type="button" data-win="60">1 хв</button>
+          <button type="button" data-win="300">5 хв</button>
+          <button type="button" data-win="600">10 хв</button>
+        </div>
+      </header>
+      <div class="chart-box">
+        <canvas id="chart" aria-label="Графік освітленості та яскравості лампи" role="img"></canvas>
+        <i class="live-dot" id="liveDot" hidden aria-hidden="true"></i>
+        <div class="chart-empty" id="chartEmpty"><b>Немає даних телеметрії</b><span>Графік з’явиться після перших вимірювань пристрою.</span></div>
+      </div>
+      <dl class="stats">
+        <div><dt>Мін.</dt><dd id="sMin">—</dd></div>
+        <div><dt>Середня</dt><dd id="sAvg">—</dd></div>
+        <div><dt>Макс.</dt><dd id="sMax">—</dd></div>
+        <div><dt>Лампа світила</dt><dd id="sOn">—</dd></div>
+        <div><dt>Енергія</dt><dd id="sEnergy">—</dd></div>
+        <div><dt>Економія</dt><dd id="sSave">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="cell c-params" aria-labelledby="h-params">
+      <header class="cell-h"><span class="idx">05</span><h2 id="h-params">Параметри автоматики</h2><span class="note">SD · CONFIG.DAT</span></header>
+      <form id="cfgForm" class="params" novalidate autocomplete="off">
+        <div class="prm">
+          <span class="code">THR</span>
+          <label for="pTHR">Поріг увімкнення</label>
+          <div class="stepper"><button type="button" data-step="-1" tabindex="-1" aria-label="Зменшити">−</button><input id="pTHR" name="THR" type="number" min="25" max="2000" step="25" inputmode="numeric"><button type="button" data-step="1" tabindex="-1" aria-label="Збільшити">+</button></div>
+          <span class="u">лк</span>
+          <span class="rng">25–2000</span>
+        </div>
+        <div class="prm">
+          <span class="code">HYST</span>
+          <label for="pHYST">Гістерезис</label>
+          <div class="stepper"><button type="button" data-step="-1" tabindex="-1" aria-label="Зменшити">−</button><input id="pHYST" name="HYST" type="number" min="0" max="500" step="10" inputmode="numeric"><button type="button" data-step="1" tabindex="-1" aria-label="Збільшити">+</button></div>
+          <span class="u">лк</span>
+          <span class="rng">0–500</span>
+        </div>
+        <div class="prm">
+          <span class="code">MINB</span>
+          <label for="pMINB">Мінімальна яскравість</label>
+          <div class="stepper"><button type="button" data-step="-1" tabindex="-1" aria-label="Зменшити">−</button><input id="pMINB" name="MINB" type="number" min="0" max="90" step="5" inputmode="numeric"><button type="button" data-step="1" tabindex="-1" aria-label="Збільшити">+</button></div>
+          <span class="u">%</span>
+          <span class="rng">0–90</span>
+        </div>
+        <div class="prm">
+          <span class="code">INT</span>
+          <label for="pINT">Інтервал запису в журнал</label>
+          <div class="stepper"><button type="button" data-step="-1" tabindex="-1" aria-label="Зменшити">−</button><input id="pINT" name="INT" type="number" min="5" max="3600" step="5" inputmode="numeric"><button type="button" data-step="1" tabindex="-1" aria-label="Збільшити">+</button></div>
+          <span class="u">с</span>
+          <span class="rng">5–3600</span>
+        </div>
+        <div class="form-bar">
+          <span class="form-info" id="cfgInfo" role="status">Очікування налаштувань від пристрою…</span>
+          <button type="button" class="btn" id="btnReset" disabled>Скинути</button>
+          <button type="submit" class="btn primary" id="btnApply" disabled>Застосувати</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="cell c-events" aria-labelledby="h-events">
+      <header class="cell-h"><span class="idx">06</span><h2 id="h-events">Події та команди</h2><span class="note" id="evCount">0</span></header>
+      <ol class="log" id="events" role="log" aria-labelledby="h-events"></ol>
+      <p class="empty" id="evEmpty">Подій ще немає.</p>
+    </section>
+
+    <section class="cell c-log" id="logCell" aria-labelledby="h-log">
+      <header class="cell-h">
+        <span class="idx">07</span><h2 id="h-log">Журнал SD-карти</h2><span class="note-inline" id="logInfo">не зчитано</span>
+        <div class="tools">
+          <button type="button" class="btn" id="btnDump">Зчитати з пристрою</button>
+          <button type="button" class="btn" id="btnCsv">Експорт графіка, CSV</button>
+          <label class="btn file">Відкрити LIGHT.CSV<input id="fileCsv" type="file" accept=".csv,.txt"></label>
+        </div>
+      </header>
+      <div class="tablewrap" id="tableWrap">
+        <table>
+          <thead><tr><th class="n">#</th><th>Дата і час</th><th class="n">Освітл., лк</th><th class="n">Лампа, %</th><th>Режим</th><th>Подія</th></tr></thead>
+          <tbody id="logBody"></tbody>
+        </table>
+        <p class="empty" id="logEmpty">Зчитайте журнал з пристрою або перетягніть сюди файл LIGHT.CSV з SD-карти.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>Сеанс <b id="fUptime">00:00:00</b></span>
+    <span>RX <b id="fRx">0</b></span>
+    <span>TX <b id="fTx">0</b></span>
+    <span>Точок <b id="fPts">0/600</b></span>
+    <span class="r">Arduino Mega 2560 ⇄ Node.js ⇄ браузер</span>
+  </footer>
+</div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/vendor/chart.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

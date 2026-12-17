@@ -1,0 +1,12 @@
+digraph G { graph[fontname="DejaVu Sans", dpi=200, nodesep=0.3, ranksep=0.3]; node[fontname="DejaVu Sans", fontsize=10, shape=box, width=2.4]; edge[fontname="DejaVu Sans", fontsize=9];
+ b[label="compute(lux, s)", shape=ellipse]; m1[label="Режим?", shape=diamond];
+ off[label="target = 0"]; man[label="target = manualBrightness"];
+ on[label="Лампа зараз\nсвітить (autoOn)?", shape=diamond, width=2.2];
+ a1[label="lux < поріг?", shape=diamond]; a2[label="lux > поріг +\nгістерезис?", shape=diamond];
+ so[label="autoOn = true\nподія «лампа ON»"]; sf[label="autoOn = false\nподія «лампа OFF»"];
+ q[label="autoOn?", shape=diamond]; calc[label="l = min(lux, поріг)\ntarget = map(l, 0, поріг, 100, minB)"]; z[label="target = 0"];
+ e[label="Повернути target", shape=ellipse];
+ b->m1; m1->off[label="OFF"]; m1->man[label="MANUAL"]; m1->on[label="AUTO"];
+ on->a1[label="ні"]; on->a2[label="так"]; a1->so[label="так"]; a2->sf[label="так"]; a1->q[label="ні"]; a2->q[label="ні"]; so->q; sf->q;
+ q->calc[label="так"]; q->z[label="ні"]; calc->e; z->e; off->e; man->e;
+}

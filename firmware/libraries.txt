@@ -1,0 +1,4 @@
+LiquidCrystal I2C
+IRremote
+RTClib
+SD

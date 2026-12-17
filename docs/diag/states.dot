@@ -1,9 +1,0 @@
-digraph G { graph[fontname="DejaVu Sans", dpi=200, rankdir=LR]; node[fontname="DejaVu Sans", shape=box, style=rounded, fontsize=11]; edge[fontname="DejaVu Sans", fontsize=9];
- start[shape=circle, label="", style=filled, fillcolor=black, width=0.2];
- AUTO[label="АВТО\n(за датчиком)"]; MANUAL[label="РУЧНИЙ\n(задана яскравість)"]; OFF[label="ВИМКНЕНО"];
- start->AUTO[label="налаштування з SD"];
- AUTO->MANUAL[label="MENU / MODE MANUAL /\nцифра, BRIGHT n"]; MANUAL->OFF[label="MENU / MODE OFF"]; OFF->AUTO[label="MENU / MODE AUTO"];
- AUTO->OFF[label="POWER"]; MANUAL->OFF[label="POWER", style=dashed]; OFF->MANUAL[label="POWER\n(повернення до попер.)", style=dashed];
- subgraph cluster_a { label="Підстани АВТО"; style=dashed; Loff[label="Лампа вимкнена"]; Lon[label="Лампа світить\nяскравість = f(lux)"];
-  Loff->Lon[label="lux < поріг"]; Lon->Loff[label="lux > поріг + гістерезис"]; }
-}

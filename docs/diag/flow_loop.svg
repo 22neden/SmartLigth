@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="631" height="927" viewBox="0 0 631 927" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="98.00" y="8.00" width="90" height="29" rx="14.5" ry="14.5" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="27.02" font-size="14" text-anchor="middle">loop()</text>
+<polyline points="143.00,37.00 143.00,55.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polyline points="143.00,55.00 143.00,73.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,73.00 139.60,64.50 146.40,64.50" fill="black"/>
+<polygon points="143.00,73.00 241.00,126.00 143.00,179.00 45.00,126.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="113.52" font-size="14" text-anchor="middle">Минуло 200 мс</text>
+<text x="143.00" y="130.52" font-size="14" text-anchor="middle">з попереднього</text>
+<text x="143.00" y="147.52" font-size="14" text-anchor="middle">вимірювання?</text>
+<polyline points="143.00,179.00 143.00,341.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="148.00" y="191.00" font-size="13">ні</text>
+<polyline points="241.00,126.00 271.00,126.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="271.00,126.00 262.50,129.40 262.50,122.60" fill="black"/>
+<text x="246.00" y="121.00" font-size="13">так</text>
+<rect x="271.00" y="103.00" width="216" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="278.00" y1="103.00" x2="278.00" y2="149.00" stroke="black" stroke-width="1.1"/>
+<line x1="480.00" y1="103.00" x2="480.00" y2="149.00" stroke="black" stroke-width="1.1"/>
+<text x="379.00" y="122.02" font-size="14" text-anchor="middle">LightSensor::update():</text>
+<text x="379.00" y="139.02" font-size="14" text-anchor="middle">8 відліків АЦП, фільтр, люкси</text>
+<polyline points="379.00,149.00 379.00,167.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="379.00,167.00 375.60,158.50 382.40,158.50" fill="black"/>
+<rect x="283.50" y="167.00" width="191" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="290.50" y1="167.00" x2="290.50" y2="213.00" stroke="black" stroke-width="1.1"/>
+<line x1="467.50" y1="167.00" x2="467.50" y2="213.00" stroke="black" stroke-width="1.1"/>
+<text x="379.00" y="186.02" font-size="14" text-anchor="middle">LampController::compute()</text>
+<text x="379.00" y="203.02" font-size="14" text-anchor="middle">(рис. 2.3)</text>
+<polyline points="379.00,213.00 379.00,231.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="379.00,231.00 375.60,222.50 382.40,222.50" fill="black"/>
+<polygon points="379.00,231.00 456.00,267.00 379.00,303.00 302.00,267.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="379.00" y="263.02" font-size="14" text-anchor="middle">Стан лампи</text>
+<text x="379.00" y="280.02" font-size="14" text-anchor="middle">змінився?</text>
+<polyline points="379.00,303.00 379.00,327.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="384.00" y="315.00" font-size="13">ні</text>
+<polyline points="456.00,267.00 486.00,267.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="486.00,267.00 477.50,270.40 477.50,263.60" fill="black"/>
+<text x="461.00" y="262.00" font-size="13">так</text>
+<rect x="486.00" y="244.00" width="137" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="554.50" y="263.02" font-size="14" text-anchor="middle">Подія «лампа</text>
+<text x="554.50" y="280.02" font-size="14" text-anchor="middle">ON/OFF» у журнал</text>
+<polyline points="554.50,290.00 554.50,327.00 379.60,327.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="379.60,327.00 388.10,323.60 388.10,330.40" fill="black"/>
+<polyline points="379.00,327.00 379.00,341.00 143.60,341.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.60,341.00 152.10,337.60 152.10,344.40" fill="black"/>
+<polyline points="143.00,341.00 143.00,359.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,359.00 139.60,350.50 146.40,350.50" fill="black"/>
+<rect x="57.50" y="359.00" width="171" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="64.50" y1="359.00" x2="64.50" y2="405.00" stroke="black" stroke-width="1.1"/>
+<line x1="221.50" y1="359.00" x2="221.50" y2="405.00" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="378.02" font-size="14" text-anchor="middle">LampController::fade():</text>
+<text x="143.00" y="395.02" font-size="14" text-anchor="middle">±1 % кожні 15 мс</text>
+<polyline points="143.00,405.00 143.00,423.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,423.00 139.60,414.50 146.40,414.50" fill="black"/>
+<polygon points="143.00,423.00 233.00,459.00 143.00,495.00 53.00,459.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="455.02" font-size="14" text-anchor="middle">Прийнято код</text>
+<text x="143.00" y="472.02" font-size="14" text-anchor="middle">ІЧ-пульта?</text>
+<polyline points="143.00,495.00 143.00,519.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="148.00" y="507.00" font-size="13">ні</text>
+<polyline points="233.00,459.00 263.00,459.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="263.00,459.00 254.50,462.40 254.50,455.60" fill="black"/>
+<text x="238.00" y="454.00" font-size="13">так</text>
+<rect x="263.00" y="436.00" width="192" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="270.00" y1="436.00" x2="270.00" y2="482.00" stroke="black" stroke-width="1.1"/>
+<line x1="448.00" y1="436.00" x2="448.00" y2="482.00" stroke="black" stroke-width="1.1"/>
+<text x="359.00" y="455.02" font-size="14" text-anchor="middle">handleRemote():</text>
+<text x="359.00" y="472.02" font-size="14" text-anchor="middle">режим, яскравість, екрани</text>
+<polyline points="359.00,482.00 359.00,519.00 143.60,519.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.60,519.00 152.10,515.60 152.10,522.40" fill="black"/>
+<polyline points="143.00,519.00 143.00,537.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,537.00 139.60,528.50 146.40,528.50" fill="black"/>
+<rect x="47.00" y="537.00" width="192" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="54.00" y1="537.00" x2="54.00" y2="583.00" stroke="black" stroke-width="1.1"/>
+<line x1="232.00" y1="537.00" x2="232.00" y2="583.00" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="556.02" font-size="14" text-anchor="middle">pollSerial(): прийом рядка,</text>
+<text x="143.00" y="573.02" font-size="14" text-anchor="middle">виконання команди порту</text>
+<polyline points="143.00,583.00 143.00,601.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,601.00 139.60,592.50 146.40,592.50" fill="black"/>
+<polygon points="143.00,601.00 224.00,620.00 143.00,639.00 62.00,620.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="624.52" font-size="14" text-anchor="middle">Минула 1 с?</text>
+<polyline points="143.00,639.00 143.00,663.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="148.00" y="651.00" font-size="13">ні</text>
+<polyline points="224.00,620.00 254.00,620.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="254.00,620.00 245.50,623.40 245.50,616.60" fill="black"/>
+<text x="229.00" y="615.00" font-size="13">так</text>
+<polygon points="265.00,597.00 421.00,597.00 410.00,643.00 254.00,643.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="337.50" y="616.02" font-size="14" text-anchor="middle">Оновити статистику,</text>
+<text x="337.50" y="633.02" font-size="14" text-anchor="middle">надіслати пакет $D</text>
+<polyline points="337.50,643.00 337.50,663.00 143.60,663.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.60,663.00 152.10,659.60 152.10,666.40" fill="black"/>
+<polyline points="143.00,663.00 143.00,681.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,681.00 139.60,672.50 146.40,672.50" fill="black"/>
+<polygon points="143.00,681.00 251.00,717.00 143.00,753.00 35.00,717.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="713.02" font-size="14" text-anchor="middle">Минув період</text>
+<text x="143.00" y="730.02" font-size="14" text-anchor="middle">запису журналу?</text>
+<polyline points="143.00,753.00 143.00,777.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="148.00" y="765.00" font-size="13">ні</text>
+<polyline points="251.00,717.00 281.00,717.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="281.00,717.00 272.50,720.40 272.50,713.60" fill="black"/>
+<text x="256.00" y="712.00" font-size="13">так</text>
+<rect x="281.00" y="694.00" width="186" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="374.00" y="713.02" font-size="14" text-anchor="middle">Періодичний запис</text>
+<text x="374.00" y="730.02" font-size="14" text-anchor="middle">у LIGHT.DAT і LIGHT.CSV</text>
+<polyline points="374.00,740.00 374.00,777.00 143.60,777.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.60,777.00 152.10,773.60 152.10,780.40" fill="black"/>
+<polyline points="143.00,777.00 143.00,795.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,795.00 139.60,786.50 146.40,786.50" fill="black"/>
+<rect x="38.50" y="795.00" width="209" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="45.50" y1="795.00" x2="45.50" y2="841.00" stroke="black" stroke-width="1.1"/>
+<line x1="240.50" y1="795.00" x2="240.50" y2="841.00" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="814.02" font-size="14" text-anchor="middle">Storage::retryIfNeeded():</text>
+<text x="143.00" y="831.02" font-size="14" text-anchor="middle">повтор ініціалізації SD (30 с)</text>
+<polyline points="143.00,841.00 143.00,859.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="143.00,859.00 139.60,850.50 146.40,850.50" fill="black"/>
+<rect x="44.50" y="859.00" width="197" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="51.50" y1="859.00" x2="51.50" y2="905.00" stroke="black" stroke-width="1.1"/>
+<line x1="234.50" y1="859.00" x2="234.50" y2="905.00" stroke="black" stroke-width="1.1"/>
+<text x="143.00" y="878.02" font-size="14" text-anchor="middle">refreshDisplay(): оновлення</text>
+<text x="143.00" y="895.02" font-size="14" text-anchor="middle">РК-дисплея (500 мс)</text>
+<polyline points="143.00,905.00 143.00,919.00 9.00,919.00 9.00,55.00 142.40,55.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="142.40,55.00 133.90,58.40 133.90,51.60" fill="black"/>
+<text x="22.00" y="487.00" font-size="13" text-anchor="middle" transform="rotate(-90 22.00 487.00)">наступна ітерація</text>
+</svg>

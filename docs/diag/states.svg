@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="556" height="524" viewBox="0 0 556 524" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="30.00" y="136.00" width="450.22" height="143.60" rx="14" ry="14" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="255.11" y="155.02" font-size="14" text-anchor="middle" font-weight="bold">АВТО</text>
+<polyline points="30.00,164.00 480.22,164.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<circle cx="50.00" cy="220.80" r="5.5" fill="black"/>
+<rect x="70.00" y="194.00" width="134.11" height="53.60" rx="10" ry="10" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="137.06" y="212.02" font-size="14" text-anchor="middle" font-weight="bold">Лампа вимкнена</text>
+<polyline points="70.00,219.80 204.11,219.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="137.06" y="236.82" font-size="14" text-anchor="middle">do / target = 0</text>
+<rect x="328.11" y="194.00" width="134.11" height="53.60" rx="10" ry="10" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="395.17" y="212.02" font-size="14" text-anchor="middle" font-weight="bold">Лампа світить</text>
+<polyline points="328.11,219.80 462.22,219.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="395.17" y="236.82" font-size="14" text-anchor="middle">do / target = f(lux)</text>
+<polyline points="55.50,220.80 70.00,220.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="70.00,220.80 61.50,224.20 61.50,217.40" fill="black"/>
+<polyline points="204.11,207.00 328.11,207.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="328.11,207.00 319.61,210.40 319.61,203.60" fill="black"/>
+<text x="266.11" y="184.89" font-size="13" text-anchor="middle">[lux &lt; T] /</text>
+<text x="266.11" y="200.49" font-size="13" text-anchor="middle">подія «лампа ON»</text>
+<polyline points="328.11,234.60 204.11,234.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="204.11,234.60 212.61,231.20 212.61,238.00" fill="black"/>
+<text x="266.11" y="249.69" font-size="13" text-anchor="middle">[lux &gt; T + H] /</text>
+<text x="266.11" y="265.29" font-size="13" text-anchor="middle">подія «лампа OFF»</text>
+<rect x="73.51" y="379.60" width="127.10" height="53.60" rx="10" ry="10" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="137.06" y="397.62" font-size="14" text-anchor="middle" font-weight="bold">ВИМКНЕНО</text>
+<polyline points="73.51,405.40 200.60,405.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="137.06" y="422.42" font-size="14" text-anchor="middle">do / target = 0</text>
+<rect x="331.62" y="379.60" width="127.10" height="70.40" rx="10" ry="10" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="395.17" y="397.62" font-size="14" text-anchor="middle" font-weight="bold">РУЧНИЙ</text>
+<polyline points="331.62,405.40 458.71,405.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="395.17" y="422.42" font-size="14" text-anchor="middle">do / target =</text>
+<text x="395.17" y="439.22" font-size="14" text-anchor="middle">manualBrightness</text>
+<polyline points="115.06,379.60 115.06,279.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="115.06,279.60 118.46,288.10 111.66,288.10" fill="black"/>
+<text x="109.06" y="310.49" font-size="13" text-anchor="end">MENU,</text>
+<text x="109.06" y="326.09" font-size="13" text-anchor="end">POWER</text>
+<text x="109.06" y="341.69" font-size="13" text-anchor="end">[попередній</text>
+<text x="109.06" y="357.29" font-size="13" text-anchor="end">= АВТО]</text>
+<polyline points="159.06,279.60 159.06,379.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="159.06,379.60 155.66,371.10 162.46,371.10" fill="black"/>
+<text x="165.06" y="333.89" font-size="13" text-anchor="start">POWER</text>
+<polyline points="373.17,279.60 373.17,379.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="373.17,379.60 369.77,371.10 376.57,371.10" fill="black"/>
+<text x="367.17" y="333.89" font-size="13" text-anchor="end">MENU</text>
+<polyline points="331.62,395.60 200.60,395.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="200.60,395.60 209.10,392.20 209.10,399.00" fill="black"/>
+<text x="266.11" y="389.09" font-size="13" text-anchor="middle">MENU, POWER</text>
+<polyline points="200.60,417.20 331.62,417.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="331.62,417.20 323.12,420.60 323.12,413.80" fill="black"/>
+<text x="266.11" y="432.29" font-size="13" text-anchor="middle">POWER</text>
+<text x="266.11" y="447.89" font-size="13" text-anchor="middle">[попередній =</text>
+<text x="266.11" y="463.49" font-size="13" text-anchor="middle">РУЧНИЙ]</text>
+<rect x="8" y="52" width="539.74462890625" height="464" rx="16" ry="16" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="22.00" y="71.02" font-size="14" text-anchor="start" font-weight="bold">Робота системи</text>
+<polyline points="410.22,52.00 410.22,136.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="410.22,136.00 406.82,127.50 413.62,127.50" fill="black"/>
+<text x="416.22" y="98.29" font-size="13" text-anchor="start">MODE AUTO</text>
+<polyline points="97.06,516.00 97.06,433.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="97.06,433.20 100.46,441.70 93.66,441.70" fill="black"/>
+<text x="91.06" y="484.89" font-size="13" text-anchor="end">MODE OFF</text>
+<polyline points="429.17,516.00 429.17,450.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="429.17,450.00 432.57,458.50 425.77,458.50" fill="black"/>
+<text x="435.17" y="473.69" font-size="13" text-anchor="start">BRIGHT n,</text>
+<text x="435.17" y="489.29" font-size="13" text-anchor="start">0–9, TEST,</text>
+<text x="435.17" y="504.89" font-size="13" text-anchor="start">MODE MANUAL</text>
+<circle cx="194.00" cy="12.00" r="7" fill="black"/>
+<polyline points="194.00,19.00 194.00,71.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="194.00,71.00 190.60,62.50 197.40,62.50" fill="black"/>
+<text x="202.00" y="36.79" font-size="13" text-anchor="start">увімкнення / setup()</text>
+<circle cx="194.00" cy="84.00" r="13.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="194.00" y="88.62" font-size="14" text-anchor="middle">H</text>
+<polyline points="194.00,97.00 194.00,136.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="194.00,136.00 190.60,127.50 197.40,127.50" fill="black"/>
+<text x="202.00" y="120.79" font-size="13" text-anchor="start">[CONFIG.DAT відсутній]</text>
+</svg>

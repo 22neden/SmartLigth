@@ -1,7 +1,0 @@
-digraph G { rankdir=LR; graph[fontname="DejaVu Sans", dpi=200]; node[fontname="DejaVu Sans", shape=box3d, fontsize=11]; edge[fontname="DejaVu Sans", fontsize=9];
- subgraph cluster_pc { label="ПК з Windows 11"; style=rounded;
-  wok[label="Симулятор Wokwi\n(VS Code / браузер)\nпрошивка SmartLight.hex"]; node_[label="Node.js 18+\nserver.js\nDeviceService"]; web[label="Браузер\nindex.html + app.js"]; }
- board[label="Arduino Mega 2560\n(фізична плата, опційно)", style=dashed];
- wok->node_[label="TCP :4000\n(RFC 2217)", dir=both]; board->node_[label="USB COM-порт", dir=both, style=dashed]; node_->web[label="HTTP :3000\nSocket.IO", dir=both];
- demo[label="DemoTransport\n(вбудований емулятор)", shape=component]; demo->node_[dir=both, style=dotted];
-}

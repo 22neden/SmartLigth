@@ -1,8 +1,0 @@
-digraph G { rankdir=LR; graph[fontname="DejaVu Sans", fontsize=12, nodesep=0.35, ranksep=0.6, dpi=200]; node[fontname="DejaVu Sans", shape=box, style="rounded,filled", fillcolor="#eef3fb", fontsize=11]; edge[fontname="DejaVu Sans", fontsize=9];
- subgraph cluster_in { label="Пристрої введення"; style=dashed; ldr[label="Фоторезистор\n(модуль LDR)"]; ir[label="ІЧ-приймач\n+ пульт"]; rtc[label="Годинник\nреального часу DS1307"]; }
- mcu[label="Arduino Mega 2560\n(мікроконтролер ATmega2560)", fillcolor="#fff2cc", height=1.2];
- subgraph cluster_out { label="Пристрої виведення"; style=dashed; lamp[label="Лампа (LED)\nШІМ-керування"]; lcd[label="РК-дисплей 20x4\nI2C"]; sd[label="microSD-карта\n(журнал, налаштування)"]; }
- pc[label="ПК: веб-сервер Node.js\n(Express, Socket.IO)", fillcolor="#e2f0d9"]; br[label="Браузер:\nпанель Chart.js", fillcolor="#e2f0d9"];
- ldr->mcu[label="аналог. A0"]; ir->mcu[label="D2"]; rtc->mcu[label="I2C"]; mcu->lamp[label="ШІМ D6"]; mcu->lcd[label="I2C"]; mcu->sd[label="SPI",dir=both];
- mcu->pc[label="UART 115200\n(протокол $D/$C/$E)", dir=both]; pc->br[label="WebSocket", dir=both];
-}

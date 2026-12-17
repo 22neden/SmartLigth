@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="676" height="896" viewBox="0 0 676 896" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="23.00" y="54.80" width="175.00" height="199.80" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="110.50" y="73.82" font-size="14" text-anchor="middle" font-weight="bold">LightSensor</text>
+<polyline points="23.00,82.60 198.00,82.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="30.00" y="98.69" font-size="13" text-anchor="start">− _filtered: float</text>
+<text x="30.00" y="114.29" font-size="13" text-anchor="start">− _raw: uint16_t</text>
+<text x="30.00" y="129.89" font-size="13" text-anchor="start">− _first: bool</text>
+<text x="30.00" y="145.49" font-size="13" text-anchor="start">− _fault: bool</text>
+<polyline points="23.00,153.00 198.00,153.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="30.00" y="169.09" font-size="13" text-anchor="start">+ begin()</text>
+<text x="30.00" y="184.69" font-size="13" text-anchor="start">+ update()</text>
+<text x="30.00" y="200.29" font-size="13" text-anchor="start">+ lux(): uint16_t</text>
+<text x="30.00" y="215.89" font-size="13" text-anchor="start">+ rawLux(): uint16_t</text>
+<text x="30.00" y="231.49" font-size="13" text-anchor="start">+ fault(): bool</text>
+<text x="30.00" y="247.09" font-size="13" text-anchor="start">− adcToLux(adc: int): uint16_t</text>
+<polyline points="30.00,248.26 190.58,248.26" fill="none" stroke="black" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="233.00" y="164.00" width="208.00" height="90.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="337.00" y="183.02" font-size="14" text-anchor="middle" font-weight="bold">RemoteControl</text>
+<polyline points="233.00,191.80 441.00,191.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="233.00,199.80 441.00,199.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="240.00" y="215.89" font-size="13" text-anchor="start">+ begin()</text>
+<text x="240.00" y="231.49" font-size="13" text-anchor="start">+ poll(&amp;digit): RemoteCmd</text>
+<text x="240.00" y="247.09" font-size="13" text-anchor="start">− decode(code, &amp;digit): RemoteCmd</text>
+<polyline points="240.00,248.26 433.62,248.26" fill="none" stroke="black" stroke-width="0.8" stroke-linejoin="round"/>
+<rect x="473.00" y="8.00" width="179.00" height="246.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="562.50" y="27.02" font-size="14" text-anchor="middle" font-weight="bold">Statistics</text>
+<polyline points="473.00,35.80 652.00,35.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="480.00" y="51.89" font-size="13" text-anchor="start">− _minLux, _maxLux: uint16_t</text>
+<text x="480.00" y="67.49" font-size="13" text-anchor="start">− _sumLux, _count: uint32_t</text>
+<text x="480.00" y="83.09" font-size="13" text-anchor="start">− _lampOnSec: uint32_t</text>
+<text x="480.00" y="98.69" font-size="13" text-anchor="start">− _energyWs: float</text>
+<polyline points="473.00,106.20 652.00,106.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="480.00" y="122.29" font-size="13" text-anchor="start">+ reset()</text>
+<text x="480.00" y="137.89" font-size="13" text-anchor="start">+ addSample(lux, brightness)</text>
+<text x="480.00" y="153.49" font-size="13" text-anchor="start">+ minLux(): uint16_t</text>
+<text x="480.00" y="169.09" font-size="13" text-anchor="start">+ maxLux(): uint16_t</text>
+<text x="480.00" y="184.69" font-size="13" text-anchor="start">+ avgLux(): uint16_t</text>
+<text x="480.00" y="200.29" font-size="13" text-anchor="start">+ lampOnSec(): uint32_t</text>
+<text x="480.00" y="215.89" font-size="13" text-anchor="start">+ uptimeSec(): uint32_t</text>
+<text x="480.00" y="231.49" font-size="13" text-anchor="start">+ energyWh(): float</text>
+<text x="480.00" y="247.09" font-size="13" text-anchor="start">+ savingPercent(): uint8_t</text>
+<rect x="18.00" y="298.60" width="185.00" height="231.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="110.50" y="317.62" font-size="14" text-anchor="middle" font-weight="bold">LampController</text>
+<polyline points="18.00,326.40 203.00,326.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="25.00" y="342.49" font-size="13" text-anchor="start">− _current: uint8_t</text>
+<text x="25.00" y="358.09" font-size="13" text-anchor="start">− _target: uint8_t</text>
+<text x="25.00" y="373.69" font-size="13" text-anchor="start">− _autoOn: bool</text>
+<text x="25.00" y="389.29" font-size="13" text-anchor="start">− _lastFade: unsigned long</text>
+<polyline points="18.00,396.80 203.00,396.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="25.00" y="412.89" font-size="13" text-anchor="start">+ begin()</text>
+<text x="25.00" y="428.49" font-size="13" text-anchor="start">+ compute(lux, s: Settings): bool</text>
+<text x="25.00" y="444.09" font-size="13" text-anchor="start">+ fade()</text>
+<text x="25.00" y="459.69" font-size="13" text-anchor="start">+ brightness(): uint8_t</text>
+<text x="25.00" y="475.29" font-size="13" text-anchor="start">+ target(): uint8_t</text>
+<text x="25.00" y="490.89" font-size="13" text-anchor="start">+ isOn(): bool</text>
+<text x="25.00" y="506.49" font-size="13" text-anchor="start">+ autoActive(): bool</text>
+<text x="25.00" y="522.09" font-size="13" text-anchor="start">− apply()</text>
+<rect x="256.00" y="298.60" width="162.00" height="309.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="337.00" y="316.69" font-size="13" text-anchor="middle">«utility»</text>
+<text x="337.00" y="333.22" font-size="14" text-anchor="middle" font-weight="bold">SmartLight.ino</text>
+<polyline points="256.00,342.00 418.00,342.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="263.00" y="358.09" font-size="13" text-anchor="start">+ settings: Settings</text>
+<text x="263.00" y="373.69" font-size="13" text-anchor="start">+ logRec: LogRecord</text>
+<text x="263.00" y="389.29" font-size="13" text-anchor="start">+ rtc: RTC_DS1307</text>
+<text x="263.00" y="404.89" font-size="13" text-anchor="start">+ prevMode: uint8_t</text>
+<text x="263.00" y="420.49" font-size="13" text-anchor="start">+ screen: Screen</text>
+<text x="263.00" y="436.09" font-size="13" text-anchor="start">+ serialBuf: char[40]</text>
+<polyline points="256.00,443.60 418.00,443.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="263.00" y="459.69" font-size="13" text-anchor="start">+ setup()</text>
+<text x="263.00" y="475.29" font-size="13" text-anchor="start">+ loop()</text>
+<text x="263.00" y="490.89" font-size="13" text-anchor="start">+ setMode(m: uint8_t)</text>
+<text x="263.00" y="506.49" font-size="13" text-anchor="start">+ setManual(b: uint8_t)</text>
+<text x="263.00" y="522.09" font-size="13" text-anchor="start">+ logEvent(e: EventType)</text>
+<text x="263.00" y="537.69" font-size="13" text-anchor="start">+ handleRemote(cmd, digit)</text>
+<text x="263.00" y="553.29" font-size="13" text-anchor="start">+ handleLine(line: char*)</text>
+<text x="263.00" y="568.89" font-size="13" text-anchor="start">+ sendData()</text>
+<text x="263.00" y="584.49" font-size="13" text-anchor="start">+ sendConfig()</text>
+<text x="263.00" y="600.09" font-size="13" text-anchor="start">+ refreshDisplay()</text>
+<rect x="471.00" y="298.60" width="183.00" height="246.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="562.50" y="317.62" font-size="14" text-anchor="middle" font-weight="bold">Storage</text>
+<polyline points="471.00,326.40 654.00,326.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="478.00" y="342.49" font-size="13" text-anchor="start">− _ok: bool</text>
+<text x="478.00" y="358.09" font-size="13" text-anchor="start">− _lastRetry: unsigned long</text>
+<polyline points="471.00,365.60 654.00,365.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="478.00" y="381.69" font-size="13" text-anchor="start">+ begin(): bool</text>
+<text x="478.00" y="397.29" font-size="13" text-anchor="start">+ ok(): bool</text>
+<text x="478.00" y="412.89" font-size="13" text-anchor="start">+ retryIfNeeded()</text>
+<text x="478.00" y="428.49" font-size="13" text-anchor="start">+ defaults(s: Settings)</text>
+<polyline points="478.00,429.66 592.21,429.66" fill="none" stroke="black" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="478.00" y="444.09" font-size="13" text-anchor="start">+ loadSettings(s: Settings): bool</text>
+<text x="478.00" y="459.69" font-size="13" text-anchor="start">+ saveSettings(s: Settings): bool</text>
+<text x="478.00" y="475.29" font-size="13" text-anchor="start">+ append(r: LogRecord): bool</text>
+<text x="478.00" y="490.89" font-size="13" text-anchor="start">+ count(): uint32_t</text>
+<text x="478.00" y="506.49" font-size="13" text-anchor="start">+ read(i, r: LogRecord): bool</text>
+<text x="478.00" y="522.09" font-size="13" text-anchor="start">+ clear(): bool</text>
+<text x="478.00" y="537.69" font-size="13" text-anchor="start">− writeCsvHeaderIfNeeded()</text>
+<rect x="29.00" y="651.60" width="163.00" height="206.20" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="110.50" y="669.69" font-size="13" text-anchor="middle">«struct»</text>
+<text x="110.50" y="686.22" font-size="14" text-anchor="middle" font-weight="bold">Settings</text>
+<text x="110.50" y="701.16" font-size="12" text-anchor="middle" font-style="italic">{packed, 15 байт}</text>
+<polyline points="29.00,709.40 192.00,709.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="36.00" y="725.49" font-size="13" text-anchor="start">+ magic: uint16_t</text>
+<text x="36.00" y="741.09" font-size="13" text-anchor="start">+ version: uint8_t</text>
+<text x="36.00" y="756.69" font-size="13" text-anchor="start">+ luxThreshold: uint16_t</text>
+<text x="36.00" y="772.29" font-size="13" text-anchor="start">+ hysteresis: uint16_t</text>
+<text x="36.00" y="787.89" font-size="13" text-anchor="start">+ manualBrightness: uint8_t</text>
+<text x="36.00" y="803.49" font-size="13" text-anchor="start">+ minBrightness: uint8_t</text>
+<text x="36.00" y="819.09" font-size="13" text-anchor="start">+ mode: uint8_t</text>
+<text x="36.00" y="834.69" font-size="13" text-anchor="start">+ logInterval: uint16_t</text>
+<text x="36.00" y="850.29" font-size="13" text-anchor="start">+ crc: uint8_t</text>
+<rect x="248.50" y="651.60" width="177.00" height="168.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="337.00" y="670.62" font-size="14" text-anchor="middle" font-weight="bold">Display</text>
+<polyline points="248.50,679.40 425.50,679.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="255.50" y="695.49" font-size="13" text-anchor="start">− _lcd: LiquidCrystal_I2C</text>
+<polyline points="248.50,703.00 425.50,703.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="255.50" y="719.09" font-size="13" text-anchor="start">+ begin()</text>
+<text x="255.50" y="734.69" font-size="13" text-anchor="start">+ showMain(lux, b, s, now, …)</text>
+<text x="255.50" y="750.29" font-size="13" text-anchor="start">+ showStats(st: Statistics)</text>
+<text x="255.50" y="765.89" font-size="13" text-anchor="start">+ showSettings(s, selected)</text>
+<text x="255.50" y="781.49" font-size="13" text-anchor="start">+ showLog(r, index, total, sd)</text>
+<text x="255.50" y="797.09" font-size="13" text-anchor="start">+ showMessage(l1, l2)</text>
+<text x="255.50" y="812.69" font-size="13" text-anchor="start">− line(row, text)</text>
+<rect x="500.00" y="651.60" width="125.00" height="175.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="562.50" y="669.69" font-size="13" text-anchor="middle">«struct»</text>
+<text x="562.50" y="686.22" font-size="14" text-anchor="middle" font-weight="bold">LogRecord</text>
+<text x="562.50" y="701.16" font-size="12" text-anchor="middle" font-style="italic">{packed, 11 байт}</text>
+<polyline points="500.00,709.40 625.00,709.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="507.00" y="725.49" font-size="13" text-anchor="start">+ unixTime: uint32_t</text>
+<text x="507.00" y="741.09" font-size="13" text-anchor="start">+ lux: uint16_t</text>
+<text x="507.00" y="756.69" font-size="13" text-anchor="start">+ brightness: uint8_t</text>
+<text x="507.00" y="772.29" font-size="13" text-anchor="start">+ mode: uint8_t</text>
+<text x="507.00" y="787.89" font-size="13" text-anchor="start">+ event: uint8_t</text>
+<text x="507.00" y="803.49" font-size="13" text-anchor="start">+ reserved: uint8_t</text>
+<text x="507.00" y="819.09" font-size="13" text-anchor="start">+ crc: uint8_t</text>
+<polygon points="337.00,298.60 342.50,291.10 337.00,283.60 331.50,291.10" fill="black" stroke="black" stroke-width="1.1"/>
+<polyline points="337.00,298.60 337.00,254.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="340.40,263.10 337.00,254.60 333.60,263.10" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="342.00" y="267.76" font-size="12" text-anchor="start">1</text>
+<polygon points="278.00,298.60 283.50,291.10 278.00,283.60 272.50,291.10" fill="black" stroke="black" stroke-width="1.1"/>
+<polyline points="278.00,298.60 278.00,276.60 110.50,276.60 110.50,254.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="113.90,263.10 110.50,254.60 107.10,263.10" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="115.50" y="267.76" font-size="12" text-anchor="start">1</text>
+<polygon points="396.00,298.60 401.50,291.10 396.00,283.60 390.50,291.10" fill="black" stroke="black" stroke-width="1.1"/>
+<polyline points="396.00,298.60 396.00,276.60 562.50,276.60 562.50,254.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="565.90,263.10 562.50,254.60 559.10,263.10" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="567.50" y="267.76" font-size="12" text-anchor="start">1</text>
+<polygon points="256.00,326.60 248.50,321.10 241.00,326.60 248.50,332.10" fill="black" stroke="black" stroke-width="1.1"/>
+<polyline points="256.00,326.60 203.00,326.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="211.50,323.20 203.00,326.60 211.50,330.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="211.00" y="321.36" font-size="12" text-anchor="start">1</text>
+<polygon points="418.00,326.60 425.50,332.10 433.00,326.60 425.50,321.10" fill="black" stroke="black" stroke-width="1.1"/>
+<polyline points="418.00,326.60 471.00,326.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="462.50,330.00 471.00,326.60 462.50,323.20" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="457.00" y="321.36" font-size="12" text-anchor="start">1</text>
+<polygon points="337.00,607.60 331.50,615.10 337.00,622.60 342.50,615.10" fill="black" stroke="black" stroke-width="1.1"/>
+<polyline points="337.00,607.60 337.00,651.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="333.60,643.10 337.00,651.60 340.40,643.10" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="342.00" y="646.76" font-size="12" text-anchor="start">1</text>
+<polyline points="110.50,529.60 110.50,651.60" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="107.10,643.10 110.50,651.60 113.90,643.10" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="116.50" y="594.56" font-size="12" text-anchor="start">«use»</text>
+<polyline points="532.50,545.20 532.50,651.60" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="529.10,643.10 532.50,651.60 535.90,643.10" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="538.50" y="602.36" font-size="12" text-anchor="start">«use»</text>
+<polyline points="248.50,685.60 192.00,685.60" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="200.50,682.20 192.00,685.60 200.50,689.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="220.25" y="680.56" font-size="12" text-anchor="middle">«use»</text>
+<polyline points="425.50,685.60 500.00,685.60" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="491.50,689.00 500.00,685.60 491.50,682.20" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="462.75" y="680.56" font-size="12" text-anchor="middle">«use»</text>
+<polyline points="654.00,531.20 668.00,531.20 668.00,875.80 110.50,875.80 110.50,857.80" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="113.90,866.30 110.50,857.80 107.10,866.30" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="337.00" y="888.76" font-size="12" text-anchor="middle">«use»</text>
+</svg>

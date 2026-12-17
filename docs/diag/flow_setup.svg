@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="421" height="724" viewBox="0 0 421 724" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="95.50" y="8.00" width="90" height="29" rx="14.5" ry="14.5" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="27.02" font-size="14" text-anchor="middle">setup()</text>
+<polyline points="140.50,37.00 140.50,55.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,55.00 137.10,46.50 143.90,46.50" fill="black"/>
+<rect x="8.00" y="55.00" width="265" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="74.02" font-size="14" text-anchor="middle">Ініціалізація Serial (115200 бод), I2C,</text>
+<text x="140.50" y="91.02" font-size="14" text-anchor="middle">РК-дисплея, датчика, ШІМ, ІЧ-приймача</text>
+<polyline points="140.50,101.00 140.50,119.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,119.00 137.10,110.50 143.90,110.50" fill="black"/>
+<polygon points="140.50,119.00 235.50,155.00 140.50,191.00 45.50,155.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="151.02" font-size="14" text-anchor="middle">Годинник RTC</text>
+<text x="140.50" y="168.02" font-size="14" text-anchor="middle">запущено?</text>
+<polyline points="140.50,191.00 140.50,215.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="145.50" y="203.00" font-size="13">так</text>
+<polyline points="235.50,155.00 265.50,155.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="265.50,155.00 257.00,158.40 257.00,151.60" fill="black"/>
+<text x="240.50" y="150.00" font-size="13">ні</text>
+<rect x="265.50" y="132.00" width="147" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="339.00" y="151.02" font-size="14" text-anchor="middle">Встановити час</text>
+<text x="339.00" y="168.02" font-size="14" text-anchor="middle">компіляції прошивки</text>
+<polyline points="339.00,178.00 339.00,215.00 141.10,215.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="141.10,215.00 149.60,211.60 149.60,218.40" fill="black"/>
+<polyline points="140.50,215.00 140.50,233.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,233.00 137.10,224.50 143.90,224.50" fill="black"/>
+<polygon points="140.50,233.00 237.50,269.00 140.50,305.00 43.50,269.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="265.02" font-size="14" text-anchor="middle">SD-карту</text>
+<text x="140.50" y="282.02" font-size="14" text-anchor="middle">ініціалізовано?</text>
+<polyline points="140.50,305.00 140.50,329.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="145.50" y="317.00" font-size="13">так</text>
+<polyline points="237.50,269.00 267.50,269.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="267.50,269.00 259.00,272.40 259.00,265.60" fill="black"/>
+<text x="242.50" y="264.00" font-size="13">ні</text>
+<polygon points="278.50,246.00 405.50,246.00 394.50,292.00 267.50,292.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="336.50" y="265.02" font-size="14" text-anchor="middle">Повідомлення</text>
+<text x="336.50" y="282.02" font-size="14" text-anchor="middle">«SD card error!»</text>
+<polyline points="336.50,292.00 336.50,329.00 141.10,329.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="141.10,329.00 149.60,325.60 149.60,332.40" fill="black"/>
+<polyline points="140.50,329.00 140.50,347.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,347.00 137.10,338.50 143.90,338.50" fill="black"/>
+<polygon points="140.50,347.00 245.50,400.00 140.50,453.00 35.50,400.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="387.52" font-size="14" text-anchor="middle">CONFIG.DAT</text>
+<text x="140.50" y="404.52" font-size="14" text-anchor="middle">прочитано, CRC</text>
+<text x="140.50" y="421.52" font-size="14" text-anchor="middle">і межі коректні?</text>
+<polyline points="140.50,453.00 140.50,477.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="145.50" y="465.00" font-size="13">так</text>
+<polyline points="245.50,400.00 275.50,400.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="275.50,400.00 267.00,403.40 267.00,396.60" fill="black"/>
+<text x="250.50" y="395.00" font-size="13">ні</text>
+<rect x="275.50" y="368.50" width="131" height="63" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="341.00" y="387.52" font-size="14" text-anchor="middle">Налаштування</text>
+<text x="341.00" y="404.52" font-size="14" text-anchor="middle">за замовчуванням,</text>
+<text x="341.00" y="421.52" font-size="14" text-anchor="middle">зберегти на SD</text>
+<polyline points="341.00,431.50 341.00,477.00 141.10,477.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="141.10,477.00 149.60,473.60 149.60,480.40" fill="black"/>
+<polyline points="140.50,477.00 140.50,495.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,495.00 137.10,486.50 143.90,486.50" fill="black"/>
+<rect x="30.00" y="495.00" width="221" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<line x1="37.00" y1="495.00" x2="37.00" y2="541.00" stroke="black" stroke-width="1.1"/>
+<line x1="244.00" y1="495.00" x2="244.00" y2="541.00" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="514.02" font-size="14" text-anchor="middle">Виміряти освітленість,</text>
+<text x="140.50" y="531.02" font-size="14" text-anchor="middle">обчислити яскравість (рис. 2.3)</text>
+<polyline points="140.50,541.00 140.50,559.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,559.00 137.10,550.50 143.90,550.50" fill="black"/>
+<rect x="55.00" y="559.00" width="171" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="578.02" font-size="14" text-anchor="middle">Записати подію «запуск»</text>
+<text x="140.50" y="595.02" font-size="14" text-anchor="middle">у журнал на SD-карті</text>
+<polyline points="140.50,605.00 140.50,623.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,623.00 137.10,614.50 143.90,614.50" fill="black"/>
+<polygon points="79.50,623.00 212.50,623.00 201.50,669.00 68.50,669.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="642.02" font-size="14" text-anchor="middle">Надіслати на ПК</text>
+<text x="140.50" y="659.02" font-size="14" text-anchor="middle">пакети $I і $C</text>
+<polyline points="140.50,669.00 140.50,687.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="140.50,687.00 137.10,678.50 143.90,678.50" fill="black"/>
+<rect x="95.50" y="687.00" width="90" height="29" rx="14.5" ry="14.5" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="140.50" y="706.02" font-size="14" text-anchor="middle">Кінець</text>
+</svg>

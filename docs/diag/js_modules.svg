@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="826" viewBox="0 0 495 826" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="10.00" y="665.40" width="77.78" height="20.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<rect x="10.00" y="685.40" width="456.32" height="132.20" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="20.00" y="680.49" font-size="13" text-anchor="start" font-weight="bold">transports</text>
+<rect x="21.50" y="8.00" width="169.00" height="153.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="106.00" y="26.09" font-size="13" text-anchor="middle">«module»</text>
+<text x="106.00" y="42.62" font-size="14" text-anchor="middle" font-weight="bold">public/app.js</text>
+<polyline points="21.50,51.40 190.50,51.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="28.50" y="67.49" font-size="13" text-anchor="start">+ ui: стан панелі</text>
+<text x="28.50" y="83.09" font-size="13" text-anchor="start">+ chart: Chart</text>
+<polyline points="21.50,90.60 190.50,90.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="28.50" y="106.69" font-size="13" text-anchor="start">+ command(name, value)</text>
+<text x="28.50" y="122.29" font-size="13" text-anchor="start">+ renderAll()</text>
+<text x="28.50" y="137.89" font-size="13" text-anchor="start">+ pushPoint(d)</text>
+<text x="28.50" y="153.49" font-size="13" text-anchor="start">+ showRecords(rows, source)</text>
+<rect x="305.82" y="8.00" width="136.00" height="184.20" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="373.82" y="26.09" font-size="13" text-anchor="middle">«module»</text>
+<text x="373.82" y="42.62" font-size="14" text-anchor="middle" font-weight="bold">server.js</text>
+<polyline points="305.82,51.40 441.82,51.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="312.82" y="67.49" font-size="13" text-anchor="start">+ parseArgs(argv)</text>
+<text x="312.82" y="83.09" font-size="13" text-anchor="start">+ createTransport(args)</text>
+<text x="312.82" y="98.69" font-size="13" text-anchor="start">+ createApp(device)</text>
+<text x="312.82" y="114.29" font-size="13" text-anchor="start">+ start()</text>
+<polyline points="305.82,121.80 441.82,121.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="312.82" y="137.89" font-size="13" text-anchor="start">GET /api/state</text>
+<text x="312.82" y="153.49" font-size="13" text-anchor="start">GET /api/history.csv</text>
+<text x="312.82" y="169.09" font-size="13" text-anchor="start">POST /api/command</text>
+<text x="312.82" y="184.69" font-size="13" text-anchor="start">POST /api/import</text>
+<rect x="37.50" y="236.20" width="137.00" height="246.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="106.00" y="255.22" font-size="14" text-anchor="middle" font-weight="bold">DeviceService</text>
+<polyline points="37.50,264.00 174.50,264.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="44.50" y="280.09" font-size="13" text-anchor="start">− buffer: string</text>
+<text x="44.50" y="295.69" font-size="13" text-anchor="start">+ connected: boolean</text>
+<text x="44.50" y="311.29" font-size="13" text-anchor="start">+ state, config: object</text>
+<text x="44.50" y="326.89" font-size="13" text-anchor="start">+ history: Point[0..600]</text>
+<text x="44.50" y="342.49" font-size="13" text-anchor="start">+ events: Event[0..100]</text>
+<text x="44.50" y="358.09" font-size="13" text-anchor="start">+ records: Record[*]</text>
+<polyline points="37.50,365.60 174.50,365.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="44.50" y="381.69" font-size="13" text-anchor="start">+ start(), stop()</text>
+<text x="44.50" y="397.29" font-size="13" text-anchor="start">+ onData(chunk)</text>
+<text x="44.50" y="412.89" font-size="13" text-anchor="start">+ handleLine(line)</text>
+<text x="44.50" y="428.49" font-size="13" text-anchor="start">+ addEvent(msg)</text>
+<text x="44.50" y="444.09" font-size="13" text-anchor="start">+ send(name, value)</text>
+<text x="44.50" y="459.69" font-size="13" text-anchor="start">+ historyCsv(): string</text>
+<text x="44.50" y="475.29" font-size="13" text-anchor="start">+ getStatus()</text>
+<rect x="285.32" y="236.20" width="177.00" height="137.40" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="373.82" y="254.29" font-size="13" text-anchor="middle">«module»</text>
+<text x="373.82" y="270.82" font-size="14" text-anchor="middle" font-weight="bold">protocol.js</text>
+<polyline points="285.32,279.60 462.32,279.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="292.32" y="295.69" font-size="13" text-anchor="start">+ MODES</text>
+<text x="292.32" y="311.29" font-size="13" text-anchor="start">+ LIMITS</text>
+<polyline points="285.32,318.80 462.32,318.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="292.32" y="334.89" font-size="13" text-anchor="start">+ parseLine(line)</text>
+<text x="292.32" y="350.49" font-size="13" text-anchor="start">+ buildCommand(name, value)</text>
+<text x="292.32" y="366.09" font-size="13" text-anchor="start">+ parseCsvLog(text)</text>
+<rect x="14.00" y="526.80" width="184.00" height="90.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="106.00" y="544.89" font-size="13" text-anchor="middle">«module»</text>
+<text x="106.00" y="561.42" font-size="14" text-anchor="middle" font-weight="bold">lampLogic.js</text>
+<polyline points="14.00,570.20 198.00,570.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="14.00,578.20 198.00,578.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="21.00" y="594.29" font-size="13" text-anchor="start">+ computeTarget(lux, s, autoOn)</text>
+<text x="21.00" y="609.89" font-size="13" text-anchor="start">+ arduinoMap(x, …)</text>
+<rect x="320.32" y="413.60" width="107.00" height="161.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="373.82" y="431.69" font-size="13" text-anchor="middle">«interface»</text>
+<text x="373.82" y="448.22" font-size="14" text-anchor="middle" font-weight="bold">Transport</text>
+<polyline points="320.32,457.00 427.32,457.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="327.32" y="473.09" font-size="13" text-anchor="start">+ name: string</text>
+<polyline points="320.32,480.60 427.32,480.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="327.32" y="496.69" font-size="13" text-anchor="start">+ open()</text>
+<text x="327.32" y="512.29" font-size="13" text-anchor="start">+ write(text)</text>
+<text x="327.32" y="527.89" font-size="13" text-anchor="start">+ close()</text>
+<polyline points="320.32,535.40 427.32,535.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="327.32" y="551.49" font-size="13" text-anchor="start" font-style="italic">події: open, data,</text>
+<text x="327.32" y="567.09" font-size="13" text-anchor="start" font-style="italic">close, error</text>
+<rect x="175.16" y="697.40" width="132.00" height="82.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="241.16" y="716.42" font-size="14" text-anchor="middle" font-weight="bold">TcpTransport</text>
+<polyline points="175.16,725.20 307.16,725.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="182.16" y="741.29" font-size="13" text-anchor="start">− host = 127.0.0.1</text>
+<text x="182.16" y="756.89" font-size="13" text-anchor="start">− port = 4000</text>
+<text x="182.16" y="772.49" font-size="13" text-anchor="start">− reconnectMs = 3000</text>
+<rect x="325.32" y="697.40" width="127.00" height="67.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="388.82" y="716.42" font-size="14" text-anchor="middle" font-weight="bold">SerialTransport</text>
+<polyline points="325.32,725.20 452.32,725.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="332.32" y="741.29" font-size="13" text-anchor="start">− path = COM3</text>
+<text x="332.32" y="756.89" font-size="13" text-anchor="start">− baudRate = 115200</text>
+<rect x="24.00" y="697.40" width="133.00" height="106.20" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="90.50" y="716.42" font-size="14" text-anchor="middle" font-weight="bold">DemoTransport</text>
+<polyline points="24.00,725.20 157.00,725.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="31.00" y="741.29" font-size="13" text-anchor="start">− dayLengthSec = 120</text>
+<polyline points="24.00,748.80 157.00,748.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="31.00" y="764.89" font-size="13" text-anchor="start">− simulateLux()</text>
+<text x="31.00" y="780.49" font-size="13" text-anchor="start">− tick()</text>
+<text x="31.00" y="796.09" font-size="13" text-anchor="start">− report()</text>
+<polyline points="190.50,42.00 305.82,42.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="297.32,45.40 305.82,42.00 297.32,38.60" fill="none" stroke="black" stroke-width="1.1"/>
+<polyline points="199.00,38.60 190.50,42.00 199.00,45.40" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="248.16" y="21.36" font-size="12" text-anchor="middle">Socket.IO,</text>
+<text x="248.16" y="35.76" font-size="12" text-anchor="middle">HTTP</text>
+<polyline points="329.82,192.20 329.82,214.20 144.50,214.20 144.50,236.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="141.10,227.70 144.50,236.20 147.90,227.70" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="149.50" y="229.96" font-size="12" text-anchor="start">device</text>
+<polyline points="411.82,192.20 411.82,236.20" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="408.42,227.70 411.82,236.20 415.22,227.70" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="416.82" y="218.16" font-size="12" text-anchor="start">«use»</text>
+<polyline points="174.50,276.20 285.32,276.20" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="276.82,279.60 285.32,276.20 276.82,272.80" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="229.91" y="269.96" font-size="12" text-anchor="middle">«use»</text>
+<polyline points="174.50,452.80 320.32,452.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="311.82,456.20 320.32,452.80 311.82,449.40" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="314.32" y="446.56" font-size="12" text-anchor="end">transport</text>
+<text x="314.32" y="466.96" font-size="12" text-anchor="end">1</text>
+<polyline points="135.00,697.40 135.00,647.40" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="241.16,697.40 241.16,647.40" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="388.82,697.40 388.82,647.40" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="135.00,647.40 388.82,647.40" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="373.82,647.40 373.82,586.60" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polygon points="373.82,574.60 366.82,586.60 380.82,586.60" fill="white" stroke="black" stroke-width="1.1"/>
+<polyline points="99.78,697.40 99.78,617.40" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="103.18,625.90 99.78,617.40 96.38,625.90" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="94.78" y="636.36" font-size="12" text-anchor="end">«use»</text>
+<polyline points="441.82,42.00 484.32,42.00 484.32,711.40 466.32,711.40" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="474.82,708.00 466.32,711.40 474.82,714.80" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="479.32" y="397.56" font-size="12" text-anchor="end">«create»</text>
+</svg>

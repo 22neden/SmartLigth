@@ -1,4 +1,0 @@
-digraph G { graph[fontname="DejaVu Sans", dpi=200, rankdir=TB, splines=false, nodesep=0.9]; node[fontname="DejaVu Sans", fontsize=10, shape=box]; edge[fontname="DejaVu Sans", fontsize=9];
- u[label="Користувач"]; b[label="Браузер"]; s[label="Node.js сервер"]; a[label="Arduino"]; sd[label="SD-карта"];
- {rank=same; u; b; s; a; sd}
-}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="571" height="510" viewBox="0 0 571 510" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="10.00" y="10.00" width="550.98" height="336.00" rx="0" ry="0" fill="none" stroke="black" stroke-width="0.9" stroke-dasharray="6 4"/>
+<text x="18.00" y="26.09" font-size="13" text-anchor="start" font-style="italic">Пристрій «Smart Light»</text>
+<rect x="224.51" y="36.00" width="112.32" height="47.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="280.67" y="56.02" font-size="14" text-anchor="middle">Живлення +5 В</text>
+<text x="280.67" y="72.82" font-size="14" text-anchor="middle">(USB)</text>
+<polyline points="280.67,83.60 280.67,123.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="280.67,123.60 277.27,115.10 284.07,115.10" fill="black"/>
+<text x="287.67" y="107.89" font-size="13" text-anchor="start">5V, GND</text>
+<rect x="216.66" y="123.60" width="128.03" height="208.40" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="280.67" y="207.22" font-size="14" text-anchor="middle">Мікроконтролер</text>
+<text x="280.67" y="224.02" font-size="14" text-anchor="middle">ATmega2560</text>
+<text x="280.67" y="240.82" font-size="14" text-anchor="middle">(плата Arduino</text>
+<text x="280.67" y="257.62" font-size="14" text-anchor="middle">Mega 2560)</text>
+<rect x="20.00" y="123.60" width="110.70" height="64.40" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="75.35" y="143.62" font-size="14" text-anchor="middle">Датчик</text>
+<text x="75.35" y="160.42" font-size="14" text-anchor="middle">освітленості</text>
+<text x="75.35" y="177.22" font-size="14" text-anchor="middle">(фоторезистор)</text>
+<polyline points="130.70,155.80 216.66,155.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="216.66,155.80 208.16,159.20 208.16,152.40" fill="black"/>
+<text x="173.68" y="149.29" font-size="13" text-anchor="middle">A0 (АЦП)</text>
+<rect x="20.00" y="204.00" width="110.70" height="47.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="75.35" y="224.02" font-size="14" text-anchor="middle">ІЧ-приймач</text>
+<text x="75.35" y="240.82" font-size="14" text-anchor="middle">і пульт ДК</text>
+<polyline points="130.70,227.80 216.66,227.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="216.66,227.80 208.16,231.20 208.16,224.40" fill="black"/>
+<text x="173.68" y="221.29" font-size="13" text-anchor="middle">D2</text>
+<rect x="20.00" y="267.60" width="110.70" height="64.40" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="75.35" y="287.62" font-size="14" text-anchor="middle">Годинник</text>
+<text x="75.35" y="304.42" font-size="14" text-anchor="middle">реального часу</text>
+<text x="75.35" y="321.22" font-size="14" text-anchor="middle">DS1307</text>
+<polyline points="130.70,299.80 216.66,299.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="216.66,299.80 208.16,303.20 208.16,296.40" fill="black"/>
+<polygon points="130.70,299.80 139.20,296.40 139.20,303.20" fill="black"/>
+<text x="173.68" y="293.29" font-size="13" text-anchor="middle">I2C, 0x68</text>
+<rect x="441.52" y="123.60" width="109.47" height="64.40" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="496.25" y="152.02" font-size="14" text-anchor="middle">Лампа</text>
+<text x="496.25" y="168.82" font-size="14" text-anchor="middle">(світлодіод)</text>
+<polyline points="344.69,155.80 441.52,155.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="441.52,155.80 433.02,159.20 433.02,152.40" fill="black"/>
+<text x="393.10" y="149.29" font-size="13" text-anchor="middle">ШІМ, D6</text>
+<rect x="441.52" y="204.00" width="109.47" height="47.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="496.25" y="224.02" font-size="14" text-anchor="middle">РК-дисплей</text>
+<text x="496.25" y="240.82" font-size="14" text-anchor="middle">20×4</text>
+<polyline points="344.69,227.80 441.52,227.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="441.52,227.80 433.02,231.20 433.02,224.40" fill="black"/>
+<text x="393.10" y="221.29" font-size="13" text-anchor="middle">I2C, 0x27</text>
+<rect x="441.52" y="267.60" width="109.47" height="64.40" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="496.25" y="287.62" font-size="14" text-anchor="middle">Карта microSD</text>
+<text x="496.25" y="304.42" font-size="14" text-anchor="middle">(журнал,</text>
+<text x="496.25" y="321.22" font-size="14" text-anchor="middle">налаштування)</text>
+<polyline points="344.69,299.80 441.52,299.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="441.52,299.80 433.02,303.20 433.02,296.40" fill="black"/>
+<polygon points="344.69,299.80 353.19,296.40 353.19,303.20" fill="black"/>
+<text x="393.10" y="293.29" font-size="13" text-anchor="middle">SPI, CS D53</text>
+<rect x="10.00" y="382.00" width="550.98" height="117.20" rx="0" ry="0" fill="none" stroke="black" stroke-width="0.9" stroke-dasharray="6 4"/>
+<text x="18.00" y="398.09" font-size="13" text-anchor="start" font-style="italic">Комп’ютер (ПК)</text>
+<rect x="212.16" y="408.00" width="137.02" height="81.20" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="280.67" y="444.82" font-size="14" text-anchor="middle">Веб-сервер Node.js</text>
+<text x="280.67" y="461.62" font-size="14" text-anchor="middle">(Express, Socket.IO)</text>
+<rect x="20.00" y="408.00" width="99.73" height="81.20" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="69.87" y="428.02" font-size="14" text-anchor="middle">Браузер:</text>
+<text x="69.87" y="444.82" font-size="14" text-anchor="middle">веб-панель</text>
+<text x="69.87" y="461.62" font-size="14" text-anchor="middle">(HTML, CSS,</text>
+<text x="69.87" y="478.42" font-size="14" text-anchor="middle">JS, Chart.js)</text>
+<polyline points="280.67,332.00 280.67,408.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="280.67,408.00 277.27,399.50 284.07,399.50" fill="black"/>
+<polygon points="280.67,332.00 284.07,340.50 277.27,340.50" fill="black"/>
+<text x="272.67" y="360.49" font-size="13" text-anchor="end">UART 115200 бод</text>
+<text x="272.67" y="376.09" font-size="13" text-anchor="end">(USB або TCP :4000)</text>
+<polyline points="119.73,448.60 212.16,448.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="212.16,448.60 203.66,452.00 203.66,445.20" fill="black"/>
+<polygon points="119.73,448.60 128.23,445.20 128.23,452.00" fill="black"/>
+<text x="165.95" y="410.89" font-size="13" text-anchor="middle">HTTP,</text>
+<text x="165.95" y="426.49" font-size="13" text-anchor="middle">WebSocket</text>
+<text x="165.95" y="442.09" font-size="13" text-anchor="middle">:3000</text>
+</svg>

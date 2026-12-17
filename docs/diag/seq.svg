@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="603" height="739" viewBox="0 0 603 739" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<circle cx="44.20" cy="15.00" r="6.50" fill="white" stroke="black" stroke-width="1.1"/>
+<polyline points="44.20,21.50 44.20,36.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="33.20,26.00 55.20,26.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="35.20,48.00 44.20,36.00 53.20,48.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<text x="44.20" y="63.02" font-size="14" text-anchor="middle">Користувач</text>
+<rect x="127.06" y="10.00" width="64.29" height="45.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="159.20" y="29.02" font-size="14" text-anchor="middle">Браузер</text>
+<text x="159.20" y="45.82" font-size="14" text-anchor="middle">(app.js)</text>
+<rect x="238.73" y="10.00" width="108.95" height="45.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="293.20" y="29.02" font-size="14" text-anchor="middle">Сервер Node.js</text>
+<text x="293.20" y="45.82" font-size="14" text-anchor="middle">(DeviceService)</text>
+<rect x="382.18" y="10.00" width="100.04" height="45.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="432.20" y="29.02" font-size="14" text-anchor="middle">Arduino Mega</text>
+<text x="432.20" y="45.82" font-size="14" text-anchor="middle">(прошивка)</text>
+<rect x="519.86" y="10.00" width="72.68" height="45.60" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="556.20" y="29.02" font-size="14" text-anchor="middle">SD-карта</text>
+<text x="556.20" y="45.82" font-size="14" text-anchor="middle">(Storage)</text>
+<polyline points="44.20,69.80 44.20,730.60" fill="none" stroke="black" stroke-width="0.9" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<polyline points="159.20,55.60 159.20,730.60" fill="none" stroke="black" stroke-width="0.9" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<polyline points="293.20,55.60 293.20,730.60" fill="none" stroke="black" stroke-width="0.9" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<polyline points="432.20,55.60 432.20,730.60" fill="none" stroke="black" stroke-width="0.9" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<polyline points="556.20,55.60 556.20,730.60" fill="none" stroke="black" stroke-width="0.9" stroke-dasharray="5 4" stroke-linejoin="round"/>
+<rect x="10.20" y="586.20" width="462.00" height="126.40" rx="0" ry="0" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="10.20,586.20 48.04,586.20 48.04,598.20 42.04,605.20 10.20,605.20" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="16.20" y="600.29" font-size="13" text-anchor="start" font-weight="bold">loop</text>
+<text x="56.04" y="600.29" font-size="13" text-anchor="start">[кожну 1 с]</text>
+<rect x="288.70" y="166.20" width="9.00" height="116.40" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<rect x="427.70" y="245.00" width="9.00" height="294.00" rx="0" ry="0" fill="white" stroke="black" stroke-width="1.1"/>
+<polyline points="44.20,121.00 159.20,121.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="150.70,124.40 159.20,121.00 150.70,117.60" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="101.70" y="98.89" font-size="13" text-anchor="middle">натискає</text>
+<text x="101.70" y="114.49" font-size="13" text-anchor="middle">«Ручний»</text>
+<polyline points="159.20,166.20 288.70,166.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="280.20,169.60 288.70,166.20 280.20,162.80" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="223.95" y="144.09" font-size="13" text-anchor="middle">'command'</text>
+<text x="223.95" y="159.69" font-size="13" text-anchor="middle">{MODE, MANUAL}</text>
+<polyline points="297.70,189.80 319.70,189.80 319.70,205.80 297.70,205.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="306.20,202.40 297.70,205.80 306.20,209.20" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="324.70" y="194.29" font-size="13" text-anchor="start">buildCommand():</text>
+<text x="324.70" y="209.89" font-size="13" text-anchor="start">перевірка меж</text>
+<polyline points="297.70,245.00 427.70,245.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="419.20,248.40 427.70,245.00 419.20,241.60" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="362.70" y="238.49" font-size="13" text-anchor="middle">&quot;MODE MANUAL\n&quot;</text>
+<polyline points="288.70,274.60 159.20,274.60" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="167.70,271.20 159.20,274.60 167.70,278.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="223.95" y="268.09" font-size="13" text-anchor="middle">ack {ok: true}</text>
+<polyline points="436.70,298.20 458.70,298.20 458.70,314.20 436.70,314.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="445.20,310.80 436.70,314.20 445.20,317.60" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="463.70" y="302.69" font-size="13" text-anchor="start">setMode</text>
+<text x="463.70" y="318.29" font-size="13" text-anchor="start">(MANUAL)</text>
+<polyline points="436.70,353.40 556.20,353.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="556.20,353.40 547.70,356.80 547.70,350.00" fill="black"/>
+<text x="496.45" y="346.89" font-size="13" text-anchor="middle">append(LogRecord)</text>
+<polyline points="427.70,383.00 293.20,383.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="301.70,379.60 293.20,383.00 301.70,386.40" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="360.45" y="376.49" font-size="13" text-anchor="middle">$E,t,1,saved</text>
+<polyline points="293.20,412.60 159.20,412.60" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="167.70,409.20 159.20,412.60 167.70,416.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="226.20" y="406.09" font-size="13" text-anchor="middle">Socket.IO 'event'</text>
+<polyline points="436.70,442.20 556.20,442.20" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polygon points="556.20,442.20 547.70,445.60 547.70,438.80" fill="black"/>
+<text x="496.45" y="435.69" font-size="13" text-anchor="middle">saveSettings()</text>
+<polyline points="427.70,471.80 293.20,471.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="301.70,468.40 293.20,471.80 301.70,475.20" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="360.45" y="465.29" font-size="13" text-anchor="middle">$C,1,300,50,70,20,10</text>
+<polyline points="293.20,501.40 159.20,501.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="167.70,498.00 159.20,501.40 167.70,504.80" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="226.20" y="494.89" font-size="13" text-anchor="middle">Socket.IO 'config'</text>
+<polyline points="427.70,531.00 293.20,531.00" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="301.70,527.60 293.20,531.00 301.70,534.40" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="360.45" y="524.49" font-size="13" text-anchor="middle">$OK</text>
+<polyline points="159.20,576.20 44.20,576.20" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="52.70,572.80 44.20,576.20 52.70,579.60" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="101.70" y="554.09" font-size="13" text-anchor="middle">режим «Ручний»</text>
+<text x="101.70" y="569.69" font-size="13" text-anchor="middle">активний</text>
+<polyline points="432.20,629.80 293.20,629.80" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="301.70,626.40 293.20,629.80 301.70,633.20" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="362.70" y="623.29" font-size="13" text-anchor="middle">$D,t,lux,b,1,1,0,1</text>
+<polyline points="293.20,659.40 159.20,659.40" fill="none" stroke="black" stroke-width="1.1" stroke-linejoin="round"/>
+<polyline points="167.70,656.00 159.20,659.40 167.70,662.80" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="226.20" y="652.89" font-size="13" text-anchor="middle">Socket.IO 'data'</text>
+<polyline points="159.20,704.60 44.20,704.60" fill="none" stroke="black" stroke-width="1.1" stroke-dasharray="6 4" stroke-linejoin="round"/>
+<polyline points="52.70,701.20 44.20,704.60 52.70,708.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="101.70" y="682.49" font-size="13" text-anchor="middle">графік: лампа</text>
+<text x="101.70" y="698.09" font-size="13" text-anchor="middle">плавно 0 → 70 %</text>
+</svg>

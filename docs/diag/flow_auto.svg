@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="386" height="874" viewBox="0 0 386 874" font-family="Times New Roman">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="51.00" y="8.00" width="116" height="29" rx="14.5" ry="14.5" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="27.02" font-size="14" text-anchor="middle">compute(lux, s)</text>
+<polyline points="109.00,37.00 109.00,55.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,55.00 105.60,46.50 112.40,46.50" fill="black"/>
+<rect x="54.50" y="55.00" width="109" height="29" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="74.02" font-size="14" text-anchor="middle">changed = false</text>
+<polyline points="109.00,84.00 109.00,102.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,102.00 105.60,93.50 112.40,93.50" fill="black"/>
+<polygon points="109.00,102.00 203.00,138.00 109.00,174.00 15.00,138.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="134.02" font-size="14" text-anchor="middle">Режим</text>
+<text x="109.00" y="151.02" font-size="14" text-anchor="middle">ВИМКНЕНО?</text>
+<polyline points="109.00,174.00 109.00,198.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="114.00" y="186.00" font-size="13">ні</text>
+<polyline points="203.00,138.00 233.00,138.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="233.00,138.00 224.50,141.40 224.50,134.60" fill="black"/>
+<text x="208.00" y="133.00" font-size="13">так</text>
+<rect x="233.00" y="115.00" width="104" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="285.00" y="134.02" font-size="14" text-anchor="middle">target = 0</text>
+<text x="285.00" y="151.02" font-size="14" text-anchor="middle">autoOn = false</text>
+<polyline points="285.00,161.00 285.00,179.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="285.00,179.00 281.60,170.50 288.40,170.50" fill="black"/>
+<rect x="213.00" y="179.00" width="144" height="29" rx="14.5" ry="14.5" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="285.00" y="198.02" font-size="14" text-anchor="middle">Повернути changed</text>
+<polyline points="109.00,198.00 109.00,216.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,216.00 105.60,207.50 112.40,207.50" fill="black"/>
+<polygon points="109.00,216.00 179.00,252.00 109.00,288.00 39.00,252.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="248.02" font-size="14" text-anchor="middle">Режим</text>
+<text x="109.00" y="265.02" font-size="14" text-anchor="middle">РУЧНИЙ?</text>
+<polyline points="109.00,288.00 109.00,312.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="114.00" y="300.00" font-size="13">ні</text>
+<polyline points="179.00,252.00 209.00,252.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="209.00,252.00 200.50,255.40 200.50,248.60" fill="black"/>
+<text x="184.00" y="247.00" font-size="13">так</text>
+<rect x="209.00" y="229.00" width="169" height="46" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="293.50" y="248.02" font-size="14" text-anchor="middle">target = manualBrightness</text>
+<text x="293.50" y="265.02" font-size="14" text-anchor="middle">autoOn = false</text>
+<polyline points="293.50,275.00 293.50,293.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="293.50,293.00 290.10,284.50 296.90,284.50" fill="black"/>
+<rect x="221.50" y="293.00" width="144" height="29" rx="14.5" ry="14.5" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="293.50" y="312.02" font-size="14" text-anchor="middle">Повернути changed</text>
+<polyline points="109.00,312.00 109.00,330.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,330.00 105.60,321.50 112.40,321.50" fill="black"/>
+<rect x="51.00" y="330.00" width="116" height="29" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="349.02" font-size="14" text-anchor="middle">wasOn = autoOn</text>
+<polyline points="109.00,359.00 109.00,377.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,377.00 105.60,368.50 112.40,368.50" fill="black"/>
+<polygon points="109.00,377.00 199.00,413.00 109.00,449.00 19.00,413.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="409.02" font-size="14" text-anchor="middle">autoOn = false</text>
+<text x="109.00" y="426.02" font-size="14" text-anchor="middle">і lux &lt; поріг?</text>
+<polyline points="109.00,449.00 109.00,473.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="114.00" y="461.00" font-size="13">ні</text>
+<polyline points="199.00,413.00 229.00,413.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="229.00,413.00 220.50,416.40 220.50,409.60" fill="black"/>
+<text x="204.00" y="408.00" font-size="13">так</text>
+<rect x="229.00" y="398.50" width="99" height="29" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="278.50" y="417.52" font-size="14" text-anchor="middle">autoOn = true</text>
+<polyline points="278.50,427.50 278.50,473.00 109.60,473.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.60,473.00 118.10,469.60 118.10,476.40" fill="black"/>
+<polyline points="109.00,473.00 109.00,491.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,491.00 105.60,482.50 112.40,482.50" fill="black"/>
+<polygon points="109.00,491.00 199.00,544.00 109.00,597.00 19.00,544.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="531.52" font-size="14" text-anchor="middle">autoOn = true</text>
+<text x="109.00" y="548.52" font-size="14" text-anchor="middle">і lux &gt; поріг +</text>
+<text x="109.00" y="565.52" font-size="14" text-anchor="middle">гістерезис?</text>
+<polyline points="109.00,597.00 109.00,621.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="114.00" y="609.00" font-size="13">ні</text>
+<polyline points="199.00,544.00 229.00,544.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="229.00,544.00 220.50,547.40 220.50,540.60" fill="black"/>
+<text x="204.00" y="539.00" font-size="13">так</text>
+<rect x="229.00" y="529.50" width="104" height="29" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="281.00" y="548.52" font-size="14" text-anchor="middle">autoOn = false</text>
+<polyline points="281.00,558.50 281.00,621.00 109.60,621.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.60,621.00 118.10,617.60 118.10,624.40" fill="black"/>
+<polyline points="109.00,621.00 109.00,639.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,639.00 105.60,630.50 112.40,630.50" fill="black"/>
+<rect x="15.50" y="639.00" width="187" height="29" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="658.02" font-size="14" text-anchor="middle">changed = (wasOn ≠ autoOn)</text>
+<polyline points="109.00,668.00 109.00,686.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,686.00 105.60,677.50 112.40,677.50" fill="black"/>
+<polygon points="109.00,686.00 164.00,705.00 109.00,724.00 54.00,705.00" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="709.52" font-size="14" text-anchor="middle">autoOn?</text>
+<polyline points="109.00,724.00 109.00,742.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,742.00 105.60,733.50 112.40,733.50" fill="black"/>
+<rect x="8.00" y="742.00" width="202" height="63" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="761.02" font-size="14" text-anchor="middle">l = min(lux, поріг)</text>
+<text x="109.00" y="778.02" font-size="14" text-anchor="middle">b = map(l, 0, поріг, 100, minB)</text>
+<text x="109.00" y="795.02" font-size="14" text-anchor="middle">target = constrain(b, minB, 100)</text>
+<polyline points="109.00,805.00 109.00,819.00" fill="none" stroke="black" stroke-width="1.1"/>
+<text x="114.00" y="736.00" font-size="13">так</text>
+<polyline points="164.00,705.00 194.00,705.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="194.00,705.00 185.50,708.40 185.50,701.60" fill="black"/>
+<text x="169.00" y="700.00" font-size="13">ні</text>
+<rect x="194.00" y="690.50" width="75" height="29" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="231.50" y="709.52" font-size="14" text-anchor="middle">target = 0</text>
+<polyline points="231.50,719.50 231.50,819.00 109.60,819.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.60,819.00 118.10,815.60 118.10,822.40" fill="black"/>
+<polyline points="109.00,819.00 109.00,837.00" fill="none" stroke="black" stroke-width="1.1"/>
+<polygon points="109.00,837.00 105.60,828.50 112.40,828.50" fill="black"/>
+<rect x="37.00" y="837.00" width="144" height="29" rx="14.5" ry="14.5" fill="white" stroke="black" stroke-width="1.1"/>
+<text x="109.00" y="856.02" font-size="14" text-anchor="middle">Повернути changed</text>
+</svg>
